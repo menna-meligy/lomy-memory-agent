@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Launcher for Lomy. Uses the local venv python if present.
+DIR="$(cd "$(dirname "$0")" && pwd)"
+if [ -x "$DIR/venv/bin/python" ]; then
+  exec "$DIR/venv/bin/python" "$DIR/lomy.py" "$@"
+fi
+exec python3 "$DIR/lomy.py" "$@"

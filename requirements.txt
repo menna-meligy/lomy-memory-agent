@@ -1,0 +1,4 @@
+anthropic>=0.40
+sounddevice>=0.4.6
+numpy>=1.24
+mlx-whisper>=0.3

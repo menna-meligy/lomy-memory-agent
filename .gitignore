@@ -1,0 +1,52 @@
+# Secrets
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+.next/
+out/
+
+# Data (local only): everything under data/ is private except the placeholder
+data/*
+!data/.gitkeep
+data/**/*.sqlite3
+chroma/
+
+# Virtualenvs, build output, caches
+venv/
+env/
+*.tsbuildinfo
+.pytest_cache/
+logs/
+*.log
+.env.*
+!.env.example
+
+# Voice
+data/voiceprint.npy
+data/voiceprint_*.npy
+
+# Audio clips (privacy)
+data/audio/
+*.wav
+*.mp3
+*.flac
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
